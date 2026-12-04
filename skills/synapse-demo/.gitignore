@@ -1,0 +1,11 @@
+# Local-only: stage state and overrides, saved browser sessions, keys, recordings
+.stage/
+stage.local.json
+.auth/
+.env
+node_modules
+out/
+test-results/
+playwright-report/
+public/take/
+__pycache__/
