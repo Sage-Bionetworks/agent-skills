@@ -1,0 +1,32 @@
+{
+  "name": "synapse-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login": "node capture/login.mjs",
+    "check": "node capture/check_session.mjs",
+    "pdf": "node capture/render_pdf.mjs",
+    "record": "node capture/record.mjs",
+    "use-take": "node capture/use_take.mjs",
+    "studio": "remotion studio",
+    "render": "remotion render Demo",
+    "typecheck": "tsc -p .",
+    "contact": "node capture/contact_sheet.mjs",
+    "narrate": "node capture/narrate.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "description": "Record polished Synapse feature demos: Playwright capture + Remotion edit",
+  "overrides": {
+    "ws": "^8.23.1"
+  }
+}

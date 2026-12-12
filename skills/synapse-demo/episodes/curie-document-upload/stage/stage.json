@@ -1,0 +1,7 @@
+{
+  "folder_id": "syn51197405",
+  "schema_uri": "org.synapse.nf-imagingassaytemplate-12.7.31",
+  "task_name": "IHC Dataset (syn51197405)",
+  "instructions": "Add metadata for these immunohistochemistry images. Tip: upload your methods document in the chat and ask the assistant to fill in the grid for you.",
+  "document": "stage/ihc_methods.pdf"
+}

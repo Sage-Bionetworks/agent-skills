@@ -20,6 +20,7 @@ A collection of agent skills for Sage Bionetworks — data science, bioinformati
 | [bootstrap-claudemd](skills/bootstrap-claudemd/SKILL.md) | Generate a new CLAUDE.md from scratch by exploring a codebase | Developer Tools |
 | [evolve-claudemd](skills/evolve-claudemd/SKILL.md) | Update existing CLAUDE.md files by analyzing code changes and auditing accuracy | Developer Tools |
 | [pull-request-description](skills/pull-request-description/SKILL.md) | Draft PR titles and descriptions that follow the repo's pull request template and pull context from the branch's Jira ticket, scaled to the size of the change | Developer Tools |
+| [synapse-demo](skills/synapse-demo/SKILL.md) | Record short, polished demo videos of Synapse features: scripted Playwright capture of synapse.org, edited with Remotion (captions, zooms, fast-forwards, optional TTS narration); per-demo episodes point at any program's sandbox | Outreach |
 
 ## Contributing
 

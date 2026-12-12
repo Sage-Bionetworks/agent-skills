@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IHC Methods – NF1 Neurofibroma Cohort</title>
+<style>
+  @page { size: Letter; margin: 0.8in 0.85in; }
+  body { font-family: "Georgia", "Times New Roman", serif; font-size: 11pt; line-height: 1.45; color: #1d1d1f; }
+  .banner { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 8.5pt; letter-spacing: .04em; text-transform: uppercase;
+            color: #8a5a00; background: #fff6e0; border: 1px solid #f0d9a0; padding: 4px 8px; display: inline-block; margin-bottom: 14px; }
+  h1 { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 17pt; margin: 0 0 2px; }
+  .sub { font-family: "Helvetica Neue", Arial, sans-serif; color: #555; font-size: 10pt; margin-bottom: 18px; }
+  h2 { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 11.5pt; margin: 18px 0 6px; border-bottom: 1px solid #ddd; padding-bottom: 3px; }
+  p { margin: 0 0 8px; text-align: justify; }
+  table { border-collapse: collapse; width: 100%; font-family: "Helvetica Neue", Arial, sans-serif; font-size: 9pt; margin-top: 6px; }
+  th, td { border: 1px solid #ccc; padding: 4px 6px; text-align: left; vertical-align: top; }
+  th { background: #f2f4f7; font-weight: 600; }
+  .note { font-size: 9pt; color: #555; margin-top: 6px; }
+</style>
+</head>
+<body>
+  <div class="banner">Synthetic document for demonstration — no real patient data</div>
+  <h1>Immunohistochemistry of NF1-Associated Neurofibromas</h1>
+  <div class="sub">Methods &amp; sample manifest · NF Developer Project demo cohort · Image set “IHC Dataset”</div>
+
+  <h2>Study subjects and tissue</h2>
+  <p>Formalin-fixed, paraffin-embedded (FFPE) tumor tissue was obtained from four individuals with a clinical
+  diagnosis of neurofibromatosis type 1 (NF1). All four individuals carry a heterozygous germline pathogenic
+  <i>NF1</i> variant (<i>NF1</i><sup>+/−</sup>); none carry an <i>NF2</i> variant (<i>NF2</i><sup>+/+</sup>).
+  Specimens comprise plexiform neurofibromas resected from peripheral nerves and cutaneous neurofibromas excised from skin.
+  Ages are reported in years at the time of surgery.</p>
+
+  <h2>Immunohistochemistry</h2>
+  <p>Sections were cut at 4&nbsp;µm, deparaffinized, and subjected to heat-induced epitope retrieval in citrate buffer (pH&nbsp;6.0).
+  Staining was performed on a Leica BOND RX autostainer with DAB detection and hematoxylin counterstain. Primary
+  antibodies were anti-SOX10 (rabbit monoclonal, clone EP268; 1:200) to label Schwann-lineage tumor cells, anti-S100
+  (rabbit polyclonal; 1:1000), and anti-Ki-67 (mouse monoclonal, clone MIB-1; 1:100) to assess proliferation.</p>
+
+  <h2>Image acquisition</h2>
+  <p>Stained slides were digitized as brightfield whole-slide images on a <b>Leica Aperio AT2</b> scanner at 20× magnification
+  (0.50&nbsp;µm/pixel). One representative region of interest (ROI) per slide was exported as an uncompressed TIFF
+  (<code>.tiff</code>). Files in this set are unprocessed exports (raw data); no quantification has been applied.</p>
+
+  <h2>Sample manifest</h2>
+  <table>
+    <thead>
+      <tr><th>File</th><th>Individual</th><th>Sex</th><th>Age (yr)</th><th>Tumor type</th><th>Anatomic site</th><th>IHC target</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>ROI-a.tiff</td><td>NF1-P01</td><td>F</td><td>14</td><td>Plexiform neurofibroma</td><td>Sciatic nerve</td><td>SOX10</td></tr>
+      <tr><td>ROI-b.tiff</td><td>NF1-P02</td><td>M</td><td>22</td><td>Plexiform neurofibroma</td><td>Brachial plexus</td><td>SOX10</td></tr>
+      <tr><td>ROI-c.tiff</td><td>NF1-P03</td><td>F</td><td>35</td><td>Cutaneous neurofibroma</td><td>Skin, upper back</td><td>S100</td></tr>
+      <tr><td>ROI-d.tiff</td><td>NF1-P03</td><td>F</td><td>35</td><td>Cutaneous neurofibroma</td><td>Skin, forearm</td><td>S100</td></tr>
+      <tr><td>ROI-e.tiff</td><td>NF1-P04</td><td>M</td><td>9</td><td>Plexiform neurofibroma</td><td>Paraspinal nerve root</td><td>Ki-67</td></tr>
+    </tbody>
+  </table>
+  <p class="note">ROI-c and ROI-d are separate lesions from the same individual.</p>
+</body>
+</html>

@@ -1,0 +1,85 @@
+{
+  "title": "Fill in metadata from a document",
+  "subtitle": "Curie, the AI assistant in Synapse Curator",
+  "outro": {
+    "headline": "Auto-annotation with documents such as protocols and manuscripts!",
+    "lines": [
+      "Accepts PDF, CSV, TSV, TXT and JSON",
+      "Review every change before it's applied"
+    ],
+    "url": "synapse.org"
+  },
+  "narration": {
+    "intro": "Here's how Curie, the AI assistant in Synapse Curator, can fill in metadata for you from a document."
+  },
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "prompt": "Help me fill this out",
+  "confirmReply": "Yes, apply all of these changes.",
+  "maxConfirmations": 5,
+  "sync": true,
+  "steps": [
+    {
+      "id": "tasks",
+      "caption": "A curation task is waiting in Tasks and Actions",
+      "narration": "A curation task is waiting in Tasks and Actions."
+    },
+    {
+      "id": "open-curator",
+      "caption": "Open it in Curator",
+      "narration": "Open it in Curator."
+    },
+    {
+      "id": "grid-empty",
+      "caption": "Every file still needs metadata",
+      "zoom": "validation",
+      "narration": "None of these image files have metadata yet."
+    },
+    {
+      "id": "open-curie",
+      "caption": "Open Curie, Curator's AI assistant",
+      "narration": "Open Curie, Curator's AI assistant."
+    },
+    {
+      "id": "attach",
+      "caption": "Attach your methods document",
+      "narration": "Attach your methods document. PDFs, spreadsheets and text files all work."
+    },
+    {
+      "id": "prompt",
+      "caption": "Ask Curie to fill it out",
+      "zoom": "chat-input",
+      "narration": "Then ask Curie to fill it out."
+    },
+    {
+      "id": "curie-working",
+      "caption": "Curie reads the document and maps it to the template",
+      "speedup": 10,
+      "narration": "Curie reads the document and maps what it finds onto the metadata template."
+    },
+    {
+      "id": "confirm",
+      "caption": "Curie checks with you before changing anything",
+      "narration": "Before changing anything, Curie checks with you."
+    },
+    {
+      "id": "applying",
+      "caption": "Curie applies the changes",
+      "speedup": 16,
+      "narration": "Once you confirm, it fills in the grid."
+    },
+    {
+      "id": "grid-filled",
+      "caption": "Every field filled from the document",
+      "zoom": "filled",
+      "narration": "Every field is filled in, straight from the document."
+    },
+    {
+      "id": "sync",
+      "caption": "Sync changes to save the metadata to Synapse",
+      "maxSeconds": 5,
+      "narration": "Sync your changes to save the metadata to Synapse."
+    }
+  ]
+}
